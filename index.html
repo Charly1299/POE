@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POE | Grupo Empresarial</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body id="inicio">
+    <header class="site-header">
+        <a class="logo" href="#inicio" aria-label="Ir al inicio">
+            <img src="assets/logo.png" alt="POE">
+        </a>
+        <nav class="menu" aria-label="Navegaci&oacute;n principal">
+            <a href="#quienes-somos">Qui&eacute;nes somos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#proyectos">Proyectos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content">
+                <p class="eyebrow">Dise&ntilde;o, energ&iacute;a y visi&oacute;n verde</p>
+                <h1>POE crea espacios funcionales y memorables.</h1>
+                <p class="hero__text">
+                    Transformamos ideas en proyectos claros, atractivos y listos para conectar con las personas.
+                </p>
+                <div class="hero__actions">
+                    <a class="btn-primary-poe" href="#proyectos">Ver proyectos</a>
+                    <a class="btn-ghost-poe" href="#servicios">Explorar servicios</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section intro">
+           
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <span>01</span>
+                    <h3>Misión</h3>
+                    <p>Liderar proyectos con profesionalismo, innovación y responsabilidad, garantizando la satisfacción y el crecimiento conjunto con nuestros clientes.</p>
+                </article>
+                <article class="feature-card">
+                    <span>02</span>
+                    <h3>Visión</h3>
+                    <p>Consolidarnos como una empresa líder en nuestro sector, reconocida por la excelencia, la innovación en tecnología y procesos, y la calidad de nuestro equipo, generando valor y rentabilidad tanto para el capital humano como económico.</p>
+                </article>
+                <article class="feature-card">
+                    <span>03</span>
+                    <h3>Concepto claro</h3>
+                    <p>Organizamos cada idea para que el mensaje se entienda r&aacute;pido y se vea profesional.</p>
+                    <h3>Invertir con propósito</h3>
+                    <p>Excelente relación inversión-beneficio que rebasa expectativas.</p>
+                    <h3>Interacci&oacute;n con el medio ambiente</h3>
+                    <p>Mantenimiento y rehabilitación que permitan sentir una engergía viva y natural.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section split" id="quienes-somos">
+            <div>
+                <p class="eyebrow">Qui&eacute;nes somos</p>
+                <h2>Un equipo enfocado en dise&ntilde;ar y construir con intenci&oacute;n.</h2>
+            </div>
+            
+            <img src="assets/diseno.png">
+            
+            <p>
+                POE combina est&eacute;tica, estructura y tecnolog&iacute;a que permite a nuestros clientes contar una historia.<br>Nuestra organización es el producto de la integración de profesionales y técnicos que trabajando en equipo logramos la consolidación de un mismo objetivo.
+            </p>
+         
+        </section>
+
+        <section class="section services" id="servicios">
+            <div class="section__heading">
+                <p class="eyebrow">Servicios</p>
+                <h2>Todo lo necesario para lanzar una idea atractiva.</h2>
+            </div>
+            <div class="service-list">
+               
+                    <li>Supervisión técnica, administrativa y financiera de obra</li>
+                    <li>Edificaciones penitenciarias y de justicia</li>
+                    <li>Edificaciones educativas</li>
+                    <li>Edificaciones para laboratorios</li>
+                    <li>Edificaciones comerciales</li>
+                    <li>Proyectos integrales</li>     
+                    <li>Industria farmacéutica</li>
+                    <li>Industria alimenticia</li>  
+                    <li>Industria de las telecomunicaciones</li>
+         
+            </div>
+        </section>
+
+        <section class="section gallery-section" id="proyectos">
+            <div class="section__heading">
+                <p class="eyebrow">Proyectos</p>
+                <h2>Experiencias que se sienten modernas.</h2>
+            </div>
+
+            <div class="gallery-viewer">
+                <figure class="featured-image">
+                    <img id="featuredImage" src="" alt="Remodelación CENDI">
+                    <figcaption id="featuredCaption">ACEROS CAMESA</figcaption>
+                </figure>
+
+                <div class="gallery-thumbs" aria-label="Selecci&oacute;n de im&aacute;genes">
+                    <button class="gallery-thumb is-active" type="button" data-full="" data-caption="ACEROS CAMESA">
+                        <img src="">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-full="" data-caption="AltosHornosDeMéxico">
+                        <img src="">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-full="" data-caption="diquimex MR">
+                        <img src="" alt="Edificio geometrico contemporaneo">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-full="" data-caption="Ideas grandes, estructura clara y ejecuci&oacute;n precisa.">
+                        <img src="" alt="Rascacielos moderno">
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        
+        <a href="https://maps.app.goo.gl/FhdToTBNmAApskxD8">Av San Antonio No. 256. Planta Baja, Ala Sur<br>Alcaldía Benito Juárez C.P. 03849, CDMX</a>
+        
+        <a>TEL. 55 4181 2261
+            E-mail: grupopoe2023@gmail.com
+
+        </a>
+        
+        <a href="#inicio">Volver arriba</a>
+
+    </footer>
+
+    <script>
+        const featuredImage = document.querySelector("#featuredImage");
+        const featuredCaption = document.querySelector("#featuredCaption");
+        const thumbs = document.querySelectorAll(".gallery-thumb");
+
+        thumbs.forEach((thumb) => {
+            thumb.addEventListener("click", () => {
+                thumbs.forEach((item) => item.classList.remove("is-active"));
+                thumb.classList.add("is-active");
+
+                featuredImage.classList.remove("is-visible");
+                window.setTimeout(() => {
+                    featuredImage.src = thumb.dataset.full;
+                    featuredImage.alt = thumb.querySelector("img").alt;
+                    featuredCaption.textContent = thumb.dataset.caption;
+                    featuredImage.classList.add("is-visible");
+                }, 120);
+            });
+        });
+
+        featuredImage.classList.add("is-visible");
+    </script>
+</body>
+</html>
