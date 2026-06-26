@@ -263,12 +263,16 @@ h3 {
 
 .split p {
     color: rgba(255, 255, 255, 0.76);
-    font-size: 1.20rem;
+    font-size: 1.10rem;
 }
 
 .split .eyebrow {
     color: var(--green);
     font-size: 1.30rem;
+}
+
+#quienes-somos div p:last-of-type {
+    margin-top: 60px;
 }
 
 .services {
