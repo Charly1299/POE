@@ -91,7 +91,7 @@ a {
     color: var(--white);
     background:
         linear-gradient(90deg, rgba(7, 16, 10, 0.9), rgba(7, 16, 10, 0.48), rgba(15, 107, 44, 0.18)),
-        url("../assets/fondo.jpeg") center/cover;
+        url("../assets/") center/cover;
 }
 
 .hero__content {
